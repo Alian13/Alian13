@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Anugrah Alian Putratama</h1>
-<h3 align="center">A passionate cybersecurity enthusiast and frontend web developer from Indonesia.</h3>
+<h3 align="center">A full-stack developer from Indonesia.</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=alian13&label=Profile%20views&color=0e75b6&style=flat" alt="alian13" /> </p>
 
